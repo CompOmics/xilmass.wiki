@@ -10,6 +10,8 @@
 resultFolder: full path to the folder with the Xilmass result files for each mgf. An mgf name is written in the title of each of these Xilmass output file.
 
 
+
+
 **Cross-linking experiment related parameters are as follows:**
 
 `crossLinkerName`: A cross-linker name, currently supporting for DSS (d0/d12), BS3(d0/d4), EDC and GA. 
@@ -27,6 +29,8 @@ resultFolder: full path to the folder with the Xilmass result files for each mgf
 `allowIntraPeptide`: T: includes to search also for intra-peptides (cross linked of the same peptides within the same protein); F: excludes to search for any intra peptide
 
 
+
+
 **In silico digestion related parameters are as follows:**
 
 `enzymeName`: enzyme name (the entire list of enzymes can be found on resources/ enzymes.txt)
@@ -38,6 +42,8 @@ resultFolder: full path to the folder with the Xilmass result files for each mgf
 `higherMass`: maximum mass of one tryptic peptide in order to include cross-linked peptide combinations
 
 
+
+
 **Peptide modifications related parameters are as follows:**
 
 `fixedModification`: list of fixed PTM names. Each PTM must be introduced via semi-colon (case insensitive)
@@ -45,6 +51,8 @@ resultFolder: full path to the folder with the Xilmass result files for each mgf
 `variableModification`: list of variable PTM names. Each PTM must be introduced via semi-colon (case insensitive)
 
 `maxModsPerPeptide`: number of maximum allowed variable modifications per peptide. 
+
+
 
 
 **Mass spectra related parameters are as following:**
@@ -58,6 +66,8 @@ resultFolder: full path to the folder with the Xilmass result files for each mgf
 `ms2Err`: fragment mass tolerance (in Dalton)
 
 
+
+
 **Spectrum processing related parameters are as follows:**
 
 `massWindow`: mass value to divide spectrum into windows during scoring	
@@ -65,6 +75,8 @@ resultFolder: full path to the folder with the Xilmass result files for each mgf
 `minimumFiltedPeaksNumberForEachWindow`: minimum number of filtered peaks per mass window during scoring - Inclusive (Default=2)
 
 `maximumFiltedPeaksNumberForEachWindow`: Set maximum number of filtered peaks per mass window during scoring - Inclusive(Default=16)
+
+
 
 
 **Multi-threading and validation related parameters are as follows:**
