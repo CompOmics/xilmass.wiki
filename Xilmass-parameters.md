@@ -1,4 +1,4 @@
-Inputs files related parameters are as follows:
+**Inputs files related parameters are as follows:**
 
 `givenDBName`: full path to the FASTA file that contains the protein sequences that are cross linked.
 
@@ -10,7 +10,7 @@ Inputs files related parameters are as follows:
 resultFolder: full path to the folder with the Xilmass result files for each mgf. An mgf name is written in the title of each of these Xilmass output file.
 
 
-Cross-linking experiment related parameters are as follows:
+**Cross-linking experiment related parameters are as follows:**
 
 `crossLinkerName`: A cross-linker name, currently supporting for DSS (d0/d12), BS3(d0/d4), EDC and GA. 
 
@@ -27,7 +27,8 @@ Cross-linking experiment related parameters are as follows:
 `allowIntraPeptide`: T: includes to search also for intra-peptides (cross linked of the same peptides within the same protein); F: excludes to search for any intra peptide
 
 
-In silico digestion related parameters are as follows:
+**In silico digestion related parameters are as follows:**
+
 `enzymeName`: enzyme name (the entire list of enzymes can be found on resources/ enzymes.txt)
 
 `miscleavaged`: number of allowed miscleavages 
@@ -37,7 +38,7 @@ In silico digestion related parameters are as follows:
 `higherMass`: maximum mass of one tryptic peptide in order to include cross-linked peptide combinations
 
 
-Peptide modifications related parameters are as follows:
+**Peptide modifications related parameters are as follows:**
 
 `fixedModification`: list of fixed PTM names. Each PTM must be introduced via semi-colon (case insensitive)
 
@@ -46,7 +47,7 @@ Peptide modifications related parameters are as follows:
 `maxModsPerPeptide`: number of maximum allowed variable modifications per peptide. 
 
 
-Mass spectra related parameters are as following:
+**Mass spectra related parameters are as following:**
 
 `fragMode`: Fragmentation modes are as follows: HCD (b and y ions also a2); CID (b and y ions), ETD (c and z ions). 
 
@@ -57,7 +58,7 @@ Mass spectra related parameters are as following:
 `ms2Err`: fragment mass tolerance (in Dalton)
 
 
-Spectrum preprocessing related parameters are as follows:
+**Spectrum processing related parameters are as follows:**
 
 `massWindow`: mass value to divide spectrum into windows during scoring	
 
