@@ -67,6 +67,7 @@ resultFolder: full path to the folder with the Xilmass result files for each mgf
 `maximumFiltedPeaksNumberForEachWindow`: Set maximum number of filtered peaks per mass window during scoring - Inclusive(Default=16)
 
 
-Multi-threading and validation related parameters are as follows:
+**Multi-threading and validation related parameters are as follows:**
+
 `threadNumbers`: number of cores for multithreading 
 
