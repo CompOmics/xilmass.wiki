@@ -3,7 +3,7 @@ Xilmass is open-source and freely available under the permissive Apache2 license
 
 **1-** Update the configuration file (xLink.properties) according to your search settings. Detailed information on the different parameters can be found on [here] (https://github.com/compomics/xilmass/wiki/Xilmass-parameters).
  
-**2-** Make sure that your database contains both target and decoy sequences. Note that you can use (DBToolKit) [https://github.com/compomics/dbtoolkit] to generate your decoy database. The header of every decoys must contain either `REVERSED` or `SHUFFLED` next to the accession number position.
+**2-** Make sure that your database contains both target and decoy sequences. Note that you can use [DBToolKit] (https://github.com/compomics/dbtoolkit) to generate your decoy database. The header of every decoys must contain either `REVERSED` or `SHUFFLED` next to the accession number position.
 
 **IMPORTANT**: If your decoy headers contain `_REVERSED` or `_SHUFFLED` next to the accession number, the underscore `_` from this header will be removed.
 
