@@ -118,9 +118,9 @@ resultFolder: full path to the folder with the Xilmass result files for each mgf
 
 `massWindow`: mass value to divide spectrum into windows during scoring	
 
-`minimumFiltedPeaksNumberForEachWindow`: minimum number of filtered peaks per mass window during scoring - Inclusive (Default=2)
+`minimumFiltedPeaksNumberForEachWindow`: minimum number of filtered peaks per mass window during scoring - Inclusive (Default=1)
 
-`maximumFiltedPeaksNumberForEachWindow`: Set maximum number of filtered peaks per mass window during scoring - Inclusive(Default=16)
+`maximumFiltedPeaksNumberForEachWindow`: Set maximum number of filtered peaks per mass window during scoring - Inclusive(Default=10)
 
 `deisotopePrecision`: Allowed tolerance between the C12 peak and the C12 with one C13 fragment peak (in Da).
 
