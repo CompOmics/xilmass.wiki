@@ -9,6 +9,11 @@
 `mgfs`: full path to the folder that contains the mgf files (MS/MS spectra)
 resultFolder: full path to the folder with the Xilmass result files for each mgf. An mgf name is written in the title of each of these Xilmass output file.
 
+`resultFolder`: Full path of the folder with the Xilmass result files for each mgf. An mgf name is written in the title of each of these Xilmass output files.
+
+`tdfile`: The validated list of target hits with a given FDR.
+
+`allXPSMoutput`: A list of merged XPSMs 
 
 
 
@@ -20,6 +25,8 @@ resultFolder: full path to the folder with the Xilmass result files for each mgf
 
 `crossLinkedProteinTypes`: intra: intra-protein cross linking; inter: inter-protein; both: inter- and intra-protein cross linking (case insensitive)
 
+`isConsideredSideReaction`: Whether side reactions are considered (T) or not (F). Enabling this option assumps S,T and Y residues as linkeable for only N-hydroxysuccinimide cross-linkers, such as DSS and BS3
+
 `searcForAlsoMonoLink`: T: includes to search also for mono-linked peptides; F: excludes to search for monolinked peptides
 
 `minLen`: minimum length of each peptide allowed in a cross linked-peptide
@@ -28,6 +35,7 @@ resultFolder: full path to the folder with the Xilmass result files for each mgf
 
 `allowIntraPeptide`: T: includes to search also for intra-peptides (cross linked of the same peptides within the same protein); F: excludes to search for any intra peptide
 
+`minRequiredPeaks`: Number of minimum required theoretical peaks along peptide-bonds from each peptide.   
 
 
 
@@ -59,11 +67,49 @@ resultFolder: full path to the folder with the Xilmass result files for each mgf
 
 `fragMode`: Fragmentation modes are as follows: HCD (b and y ions also a2); CID (b and y ions), ETD (c and z ions). 
 
-`ms1Err`: precursor mass tolerance (either PPM or Dalton)
+`peptide_tol_total`: Total number of peptide_tol windows. Make sure to give the right value, peptide_tol_total=1 will only identify peptide_tol_1 even if there are other mass-windows given.
 
-`isMS1PPM`: precursor mass tolerance in either T: PPM or F: Dalton
+`peptide_tol1`: The first opened-peptide_tol window in either PPM or Da according to is_peptide_tol1.
 
-`ms2Err`: fragment mass tolerance (in Dalton)
+`is_peptide_tol1_PPM`: Unit of the first opened-peptide_tol window is either PPM (T) or Da (F)
+
+`peptide_tol1_base`: Center of peptide_tol1 mass window. For example, peptide_tol1 as 2Da with peptide_tol_base as 1.5Da will open a window with values of -0.5Da to 3.5Da. Note that the unit of this base is always Dalton.
+
+
+`peptide_tol2`: The second opened-peptide_tol_window
+
+`is_peptide_tol2_PPM`: The unit of the second opened-peptide_tol_window
+
+`peptide_tol2_base`: Center of peptide_tol2 mass window
+
+
+`peptide_tol3`: The third opened-peptide_tol_window
+
+`is_peptide_tol3_PPM`: The unit of the third opened-peptide_tol_window
+
+`peptide_tol3_base`: Center of peptide_tol3 mass window.
+
+
+`peptide_tol4`: The fourth opened-peptide_tol_window
+
+`is_peptide_tol4_PPM`: The unit of the fourth opened-peptide_tol_window
+
+`peptide_tol4_base`: Center of peptide_tol4 mass window.
+
+
+`peptide_tol5`: The fifth opened-peptide_tol_window
+
+`is_peptide_tol5_PPM`: The unit of the fifth opened-peptide_tol_window
+
+`peptide_tol5_base`: Center of peptide_tol5 mass window.
+
+
+`minPrecMassIsotopicPeakSelected`: minimum precursor mass (Da) that C13 peak might be selected over C12 (we start observing C13 peak selection above this given precursor mass).
+
+`msms_tol`: Fragment mass tolerance (in Dalton)
+
+`report_in_ppm`: Reporting MS1 differences in either PPM(T) or Da (F).
+
 
 
 
@@ -76,6 +122,9 @@ resultFolder: full path to the folder with the Xilmass result files for each mgf
 
 `maximumFiltedPeaksNumberForEachWindow`: Set maximum number of filtered peaks per mass window during scoring - Inclusive(Default=16)
 
+`deisotopePrecision`: Allowed tolerance between the C12 peak and the C12 with one C13 fragment peak (in Da).
+
+`deconvulatePrecision`: The precision to select if a singly charged and its deconvoluted peak exist within this precision value (in Da).
 
 
 
