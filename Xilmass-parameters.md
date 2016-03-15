@@ -25,7 +25,11 @@ resultFolder: full path to the folder with the Xilmass result files for each mgf
 
 `crossLinkedProteinTypes`: intra: intra-protein cross linking; inter: inter-protein; both: inter- and intra-protein cross linking (case insensitive)
 
-`isConsideredSideReaction`: Whether side reactions are considered (T) or not (F). Enabling this option assumps S,T and Y residues as linkeable for only N-hydroxysuccinimide cross-linkers, such as DSS and BS3
+`isConsideredSideReactionSerine`: Whether side reactions are considered (T) or not (F). Enabling this option assumps Serine (S) residue as linkeable for only N-hydroxysuccinimide cross-linkers, such as DSS and BS3
+
+`isConsideredSideReactionThreonine`: Whether side reactions are considered (T) or not (F). Enabling this option assumps Threonine (T) residue as linkeable for only N-hydroxysuccinimide cross-linkers, such as DSS and BS3
+
+`isConsideredSideReactionTyrosine`: Whether side reactions are considered (T) or not (F). Enabling this option assumps Tyrosine(Y) residue as linkeable for only N-hydroxysuccinimide cross-linkers, such as DSS and BS3
 
 `searcForAlsoMonoLink`: T: includes to search also for mono-linked peptides; F: excludes to search for monolinked peptides
 
