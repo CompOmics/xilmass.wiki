@@ -4,7 +4,7 @@
 
 `contaminantDBName`: full path to the FASTA file that contains contaminant protein sequences (OPTIONAL). If this information is provided, contaminant proteins are in silico digested and scored. Such contaminant derived spectra will not be included in the final identification list.
 
-`cxDBName`: full path to the cross linked protein database with a name (and no file extension).
+`cxDBName`: full path of the search database that contain cross-linked and mono-linked peptides. Required only a name (and no file extension). .
 
 `mgfs`: full path to the folder that contains the mgf files (MS/MS spectra)
 resultFolder: full path to the folder with the Xilmass result files for each mgf. An mgf name is written in the title of each of these Xilmass output file.
