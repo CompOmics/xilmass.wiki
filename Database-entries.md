@@ -9,8 +9,8 @@ An example for a cross-linked peptide entry:
     K*TFTKWVNKHLIK|ASEGKK*DERDR
 
 An example for a mono-linked peptide entry:
->4Q57:B(22-27)_5-monolinked
-DRVQ K*K
+    >4Q57:B(22-27)_5-monolinked
+    DRVQ K*K
 
 
 An example of such cross-linked peptide database can be found on [here](TODOADD)
