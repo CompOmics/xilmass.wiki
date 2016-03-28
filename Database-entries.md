@@ -5,10 +5,12 @@ A cross-linked peptide search database is written to a modified FASTA version wi
 **Sequence:** Peptide sequences are written with an asterisk (`*`). Two peptide sequences are separated from each other by a vertical bar (`|`). The first part comes from the longer putative peptide sequence. If two peptides have the same length, the first peptide is randomly selected. In case that the entry is for mono-linked peptides, this peptide contains only one peptide with an asterisk (`*`) that shows a linked residue.
 
 An example for a cross-linked peptide entry:
+
     >Q15149(25-37)_1_Q15149(11-21)_6
     K*TFTKWVNKHLIK|ASEGKK*DERDR
 
 An example for a mono-linked peptide entry:
+
     >4Q57:B(22-27)_5-monolinked
     DRVQ K*K
 
