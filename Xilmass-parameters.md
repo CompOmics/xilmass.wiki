@@ -136,3 +136,14 @@ resultFolder: full path to the folder with the Xilmass result files for each mgf
 
 `threadNumbers`: number of cores for multithreading 
 
+`isPercolatorAsked`: T: Write separate Percolator input files; F: Do not write Percolator input files (Still not fully-functional and tested)
+
+`isSPLITFDR`: T: splits the XL sites lists into two groups and computes FDR for each sub-XL sites with the following 
+
+`fdrInterPro` and `fdrIntraPro` parameters. F: computes FDR from all XL sites without splitting with using `fdr` option
+
+`fdrInterPro`: A double value to compute FDR from only inter-protein XL site containing XPSMs by splitting XPSMs into two group as inter-protein and intra-protein XL sites lists. 
+
+`fdrIntraPro`: A double value to compute FDR from only intra-protein XL site containing XPSMs by splitting XPSMs into two group as inter-protein and intra-protein XL sites lists.
+
+`fdr`: A double value to compute FDR with all XL sites; this is only function if isSPLITFDR is set to F.
