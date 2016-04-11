@@ -108,7 +108,6 @@ resultFolder: full path to the folder with the Xilmass result files for each mgf
 `peptide_tol5_base`: Center of peptide_tol5 mass window.
 
 
-`minPrecMassIsotopicPeakSelected`: minimum precursor mass (Da) that C13 peak might be selected over C12 (we start observing C13 peak selection above this given precursor mass).
 
 `msms_tol`: Fragment mass tolerance (in Dalton)
 
@@ -125,6 +124,9 @@ resultFolder: full path to the folder with the Xilmass result files for each mgf
 `minimumFiltedPeaksNumberForEachWindow`: minimum number of filtered peaks per mass window during scoring - Inclusive (Default=1)
 
 `maximumFiltedPeaksNumberForEachWindow`: Set maximum number of filtered peaks per mass window during scoring - Inclusive(Default=10)
+
+
+`minPrecMassIsotopicPeakSelected`: minimum precursor mass (Da) that C13 peak might be selected over C12 (we start observing C13 peak selection above this given precursor mass).
 
 `deisotopePrecision`: Allowed tolerance between the C12 peak and the C12 with one C13 fragment peak (in Da).
 
