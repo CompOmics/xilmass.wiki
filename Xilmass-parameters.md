@@ -67,7 +67,7 @@ resultFolder: full path to the folder with the Xilmass result files for each mgf
 
 
 
-**Mass spectra related parameters are as following:**
+**Scoring related parameters are as following:**
 
 `fragMode`: Fragmentation modes are as follows: HCD (b and y ions also a2); CID (b and y ions), ETD (c and z ions). 
 
