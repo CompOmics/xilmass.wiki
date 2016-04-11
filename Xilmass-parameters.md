@@ -39,7 +39,7 @@ resultFolder: full path to the folder with the Xilmass result files for each mgf
 
 `allowIntraPeptide`: T: includes to search also for intra-peptides (cross linked of the same peptides within the same protein); F: excludes to search for any intra peptide
 
-`minRequiredPeaks`: Number of minimum required theoretical peaks along peptide-bonds from each peptide.   
+  
 
 
 
@@ -114,7 +114,7 @@ resultFolder: full path to the folder with the Xilmass result files for each mgf
 
 `report_in_ppm`: Reporting MS1 differences in either PPM(T) or Da (F).
 
-
+`minRequiredPeaks`: Number of minimum required theoretical peaks along peptide-bonds from each peptide. 
 
 
 
