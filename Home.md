@@ -6,5 +6,5 @@ This wiki consists of the following page:
 
 [1.1. Xilmass parameters](https://github.com/compomics/xilmass/wiki/1.1.-Xilmass-parameters)
 
-[2. Database entries](https://github.com/compomics/xilmass/wiki/2.-Database-entries)
+[2. Database](https://github.com/compomics/xilmass/wiki/2.-Database)
 
