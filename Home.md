@@ -4,9 +4,16 @@ Xilmass is open-source and freely available under the permissive Apache2 license
 
 This wiki consists of the following page:
 
-[1. Step by step: How to run Xilmass](https://github.com/compomics/xilmass/wiki/1.-Step-by-step:-How-to-run-Xilmass)
+[1. Start up Xilmass: How to run Xilmass](https://github.com/compomics/xilmass/wiki/1.-Start-up-Xilmass)
 
-[1.1. Xilmass parameters](https://github.com/compomics/xilmass/wiki/1.1.-Xilmass-parameters)
+[2. Instructions to run GUI for the identifications of cross linked peptides](https://github.com/compomics/xilmass/wiki/2.-Instructions-to-run-GUI-for-the-identifications-of-cross-linked-peptides)
 
-[2. Database](https://github.com/compomics/xilmass/wiki/2.-Database)
+[3. Instruction to run command line (CLI) version for the identification of identify cross linked peptides](https://github.com/compomics/xilmass/wiki/3.-Instruction-to-run-command-line-(CLI)-version-for-the-identification-of-identify-cross-linked-peptides)
 
+[3.1. Xilmass parameters CLI](https://github.com/compomics/xilmass/wiki/3.1.-Xilmass-parameters-CLI)
+
+[3.2. Modifications] (https://github.com/compomics/xilmass/wiki/3.2.-Modifications)
+
+[4. Visualizing the Xilmass score results](https://github.com/compomics/xilmass/wiki/4.-Visualizing-the-Xilmass-score-results)
+
+[5. Database](https://github.com/compomics/xilmass/wiki/5.-Database)
