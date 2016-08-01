@@ -6,14 +6,14 @@ This wiki consists of the following page:
 
 [1. Start up Xilmass: How to run Xilmass](https://github.com/compomics/xilmass/wiki/1.-Start-up-Xilmass)
 
-[2. Instructions to run GUI for the identifications of cross linked peptides](https://github.com/compomics/xilmass/wiki/2.-Instructions-to-run-GUI-for-the-identifications-of-cross-linked-peptides)
+[2. Instructions to run a graphical user-interface (GUI) version for the identifications of cross linked peptides](https://github.com/compomics/xilmass/wiki/2.-Instructions-to-run-GUI-for-the-identifications-of-cross-linked-peptides)
 
-[3. Instruction to run command line (CLI) version for the identification of identify cross linked peptides](https://github.com/compomics/xilmass/wiki/3.-Instruction-to-run-command-line-(CLI)-version-for-the-identification-of-identify-cross-linked-peptides)
+[3. Instructions to run a command line (CLI) version for the identification of cross linked peptides](https://github.com/compomics/xilmass/wiki/3.-Instruction-to-run-command-line-(CLI)-version-for-the-identification-of-cross-linked-peptides)
 
 [3.1. Xilmass parameters CLI](https://github.com/compomics/xilmass/wiki/3.1.-Xilmass-parameters-CLI)
 
 [3.2. Modifications] (https://github.com/compomics/xilmass/wiki/3.2.-Modifications)
 
-[4. Visualizing the Xilmass peptide-to-spectrum matches](https://github.com/compomics/xilmass/wiki/4.-Visualizing-the-Xilmass-peptides-to-spectrum-matches)
+[4. Visualizing the Xilmass peptides-to-spectrum matches](https://github.com/compomics/xilmass/wiki/4.-Visualizing-the-Xilmass-score-results)
 
 [5. Database](https://github.com/compomics/xilmass/wiki/5.-Database)
