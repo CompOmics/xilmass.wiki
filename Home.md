@@ -14,6 +14,6 @@ This wiki consists of the following page:
 
 [3.2. Modifications] (https://github.com/compomics/xilmass/wiki/3.2.-Modifications)
 
-[4. Visualizing the Xilmass peptides-to-spectrum matches](https://github.com/compomics/xilmass/wiki/4.-Visualizing-the-Xilmass-score-results)
+[4. Visualizing the Xilmass peptides-to-spectrum matches](https://github.com/compomics/xilmass/wiki/4.-Visualizing-the-Xilmass-peptides-to-spectrum-matches)
 
 [5. Database](https://github.com/compomics/xilmass/wiki/5.-Database)
