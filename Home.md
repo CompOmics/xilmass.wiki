@@ -8,7 +8,7 @@ This wiki consists of the following page:
 
 [2. Instructions to run a graphical user-interface (GUI) version for the identifications of cross linked peptides](https://github.com/compomics/xilmass/wiki/2.-Instructions-to-run-GUI-for-the-identifications-of-cross-linked-peptides)
 
-[3. Instructions to run a command line (CLI) version for the identification of cross linked peptides](https://github.com/compomics/xilmass/wiki/3.-Instruction-to-run-command-line-(CLI)-version-for-the-identification-of-cross-linked-peptides)
+[3. Instructions to run a command line (CLI) version for the identification of cross linked peptides](https://github.com/compomics/xilmass/wiki/3.-Instructions-to-run-command-line-(CLI)-version-for-the-identification-of-cross-linked-peptides)
 
 [3.1. Xilmass parameters CLI](https://github.com/compomics/xilmass/wiki/3.1.-Xilmass-parameters-CLI)
 
